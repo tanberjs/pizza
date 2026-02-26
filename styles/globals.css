@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-dark text-light antialiased;
+}
+
+a {
+  @apply text-primary hover:text-secondary transition-colors;
+}
+
+.card {
+  @apply bg-neutral-900/70 backdrop-blur rounded-xl shadow-card p-6;
+}
